@@ -1,0 +1,32 @@
+{
+  "name": "adb-tv-watchdog-lite",
+  "version": "0.1.0",
+  "description": "A tiny watchdog for Android TV / Fire TV over adb: what's focused, what's playing, is it alive.",
+  "keywords": [
+    "adb",
+    "android-tv",
+    "fire-tv",
+    "cli",
+    "watchdog",
+    "debugging",
+    "dumpsys",
+    "logcat"
+  ],
+  "license": "MIT",
+  "main": "src/cli.js",
+  "bin": {
+    "adb-tv-watchdog": "bin/adb-tv-watchdog.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.12.2"
+  },
+  "scripts": {
+    "check": "node --check bin/adb-tv-watchdog.js && node --check src/cli.js && node --check src/adb.js && node --check src/net-check.js && node --check src/parse.js && node --check src/format.js && node --check src/commands/connect.js && node --check src/commands/status.js && node --check src/commands/watch.js && node --check src/commands/logcat.js"
+  }
+}
